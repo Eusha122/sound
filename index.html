@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Synthwave Theremin 🎹</title>
+    
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/control_utils/control_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <video class="input_video" playsinline></video>
+        <div class="grid-floor"></div>
+        <canvas class="output_canvas"></canvas>
+
+        <div class="ui-layer">
+            <h1>SYNTHWAVE THEREMIN</h1>
+            <div id="freq-display" class="status-box">WAITING FOR INPUT</div>
+        </div>
+
+        <div class="controls">
+            ↔️ X-AXIS: PITCH &nbsp;|&nbsp; ↕️ Y-AXIS: FILTER<br>
+            ☝️ SINE &nbsp;|&nbsp; ✌️ SAW &nbsp;|&nbsp; 🤟 SQUARE
+        </div>
+
+        <button id="start-btn" class="start-btn" onclick="initAudio()">CLICK TO START</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
